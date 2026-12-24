@@ -1,4 +1,16 @@
 {
-  "updated": "",
-  "packages": {}
+  "updated": "2026-12-24 13:02 UTC",
+  "packages": {
+    "com.ntonia.scrollshotcc": {
+      "package": "com.ntonia.scrollshotcc",
+      "files": {
+        "roothide": "https://github.com/Ntonia-ios/TweakDebFactory/releases/download/factory-latest/com.ntonia.scrollshotcc-1.1-roothide.deb",
+        "rootless": "https://github.com/Ntonia-ios/TweakDebFactory/releases/download/factory-latest/com.ntonia.scrollshotcc-1.1-rootless.deb"
+      },
+      "name": "滚动长截图",
+      "version": "1.1",
+      "updated": "2026-12-24 13:02 UTC",
+      "run": 1
+    }
+  }
 }
